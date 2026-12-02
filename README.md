@@ -12,18 +12,6 @@
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
 I am a Sports Analyst and broadcaster for WVUD. I hope one day I can bring my Analysis skills higher using websites like GitHub. Coding is something I have been trying to get better at and will greatly improve how I can read and analyze data 
 
-## My skills
-
-<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
-
-| Skill | My level (1–5) |
-| Power Point |4|
-| Excel | 4 |
-| Python | 2 |
-| Data visualization | 3|
-| Machine learning | 2 |
-| Presenting to a team | 4 |
-| Canva | 4 |
 ## My projects
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
